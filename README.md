@@ -1,10 +1,10 @@
 🐍 Python Basic Project – 1
-A beginner-friendly Python project that demonstrates the use of while loops and if–else statements through small, practical programs. This project is designed to strengthen logic-building skills and provide a solid foundation for more advanced programming.
+A beginner-friendly Python project that demonstrates the use of while loops and if–else statements through small, practical programs. This project is designed to strengthen logic-building skills and serve as a foundation for more advanced programming.
+
 📘 Project Overview
-This project contains multiple exercises covering:
+This project includes a variety of exercises grouped into three categories:
 
-While Loop Programs
-
+🔁 While Loop Programs
 Print numbers from 1 to 10
 
 Reverse a number
@@ -23,8 +23,7 @@ Generate Fibonacci series
 
 Simple guessing game
 
-If–Else Programs
-
+🔍 If–Else Programs
 Check if a number is positive, negative, or zero
 
 Determine if a number is even or odd
@@ -39,9 +38,8 @@ Check divisibility by 5 and 11
 
 Leap year checker
 
-Nested If–Else Programs
-
-Classify numbers as positive/negative/zero and further check even/odd
+🔄 Nested If–Else Programs
+Classify numbers and check even/odd
 
 Grade calculation based on marks
 
@@ -50,41 +48,50 @@ Age classification (Child, Teenager, Adult, Senior)
 Find the largest among three numbers
 
 🎯 Purpose
-The goal of this project is to:
+This project helps:
 
-Practice control flow in Python using loops and conditionals.
+Practice control flow using loops and conditionals
 
-Strengthen problem-solving skills with small, structured programs.
+Build confidence in writing structured Python code
 
-Build a foundation for more advanced projects in Python and data analysis.
+Prepare for more advanced topics like functions, data structures, and file handling
 
 🚀 How to Run
-Clone the repository or download the .py file.
+Clone the repository or download the .py file
 
-Run the program in your terminal or VS Code using:
+Open the file in VS Code or any Python IDE
+
+Run the program using:
 
 bash
-python Python Basic Project-1.py
-Follow the prompts for input and view the outputs.
+python Python_Basic_Project_1.py
+Follow the prompts and explore each exercise interactively
 
 📂 Project Structure
 Code
-Python Basic Project-1.py   # Main file containing all exercises
+Python_Basic_Project_1.py   # Main file containing all exercises
 README.md                   # Project documentation
 📝 Sample Output
-Example: Fibonacci Series (n = 5)
+Fibonacci Series (n = 5):
 
 Code
 Enter N = 5
 0 1 1 2 3
-Example: Palindrome Check
+Palindrome Check:
 
 Code
 Enter a Number = 121
-Yes, its a palindrome number
-🌟 Future Improvements
-Split exercises into separate files for easier navigation.
+Yes, it's a palindrome number
+Voting Eligibility:
 
-Add unit tests for each program.
+Code
+Enter Your Age = 17
+You are a Minor and you cannot vote
+🌟 Future Enhancements
+Split exercises into separate files for modularity
 
-Provide more examples and edge case handling.
+Add comments and docstrings for clarity
+
+Include test cases and edge case handling
+
+Create a GUI version using Tkinter or PyQt
